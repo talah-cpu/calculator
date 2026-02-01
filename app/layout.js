@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Currency | Converter",
-  description: "convert any currency",
+  title: "calculator",
+  description: "advanced and basic calculator",
 };
 
 export default function RootLayout({ children }) {
